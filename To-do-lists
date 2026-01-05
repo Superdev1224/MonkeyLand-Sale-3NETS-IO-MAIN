@@ -1,0 +1,223 @@
+Here I leave you:
+
+- Currently, in the claim box, 100% of what has been purchased appears, the corresponding % of claim that we put in the tables should appear. And it should be unlocked step by step depending on the months that were put.
+
+<!-- - In the mobile menu, put the orange Affiliate button that was there before, since it is more visible and is important and eliminate the other affiliate that is currently there. -->
+
+<!-- - In Earn an extra 10% from referral, put a white button so that it is very visible and also adapt it to the mobile. -->
+
+<!-- - The bonus is no longer reset when you buy, but now it does not increase when you put more money. -->
+
+<!-- - Before starting the rounds, during the rounds and during the round pause, a LING SEED ROUND message appears, I don't know if you have changed it but you have to put MKYL Presale Round. (I've sent you a photo) -->
+
+I think that would be all, you also have to check everything once the pre-sale is over, such as claims, burns, unlocked tokens, unlocked months, etc.
+
+
+
+
+
+
+
+
+List of Settings:
+
+- You can't claim rewards from the network, sponsors, an error appears, I've sent you a photo..
+
+<!-- - Put a box where you can see how many extra coins they are earning with the bonus, we've talked about it and I've sent you a photo. -->
+
+<!-- - Keep the bonus visible once they have bought. (currently everything is reset, I've sent you a photo) -->
+
+<!-- - Before buying a wallet appears, delete it and put: You are going to Buy XXX and the currency. I've sent you a photo -->
+
+<!-- - Make Earn an extra 10% from referrals much more visible. -->
+
+<!-- - Change before the rounds, between rounds and during the rounds Ling Seed Round for MKYL presale round. -->
+
+- Create the claim area with everything you need so that when the presale ends you can claim and check well.
+
+<!-- - In the menu, when you click on the sections, make the menu disappear. When you click on presale, it takes you to the home page since it takes you to the admin area. -->
+
+- Then we would need to review when the pre-sale ends the claims, bonuses, token burns... and everything to make sure it's okay.
+
+
+
+04/19/25 - Lists
+<!-- 4. Referral Tests:: on ReferrerClaim -->
+
+2. Total Raised in USD through all presale stages so far
+
+1. Update EVM Presale Start after Solana Presale Start
+
+3. EVM Txns:: toast returns success before Txn confirm, So it shows Success noti when txn is failed
+
+
+
+
+
+
+04/21/25 - Lists
+
+1. Smart Contract Update
+- Update smart contract with onlyOperator - setTimeUnit, startTime, changeClaimStartTime, 
+- Remove unnecesarry variables and optimize functions
+- Require Text: mQsala --> Monkey 
+
+2. when confirming transaction, show loading circle 
+
+
+04/22/25 - Lists
+1. Solana Referral Doesn't work
+
+<!-- 3. update next claim time in useState -->
+
+2. Update nativePrice on buy-layout page
+
+<!-- 4. Test on Eth and BSC for claiming with live backend -->
+
+<!-- 5. Solana Referral Testing -->
+
+6.Solana Program update 
+- Merge Sol + Eth + BSC total Sold on Solana PG
+- Burn unsold token burn
+
+
+- User Claim Check  -----------> checking, complete when back
+- Category Claim Check -----------> not check, check after back
+
+7. For testing, just apply to merge all tokens via networks, and test on Solana, Ethereum, BSC
+8. Add admin feature: UnSold_Token_Burn, InitVesting, Relayer_Nets_TOkens
+9. Solana token calculation wrong on USDC, and USDT
+
+
+
+
+========================================== Testing with Client
+04/23/25 - Comments
+1. token amount calculation in case of USDC and USDT
+
+2. Referral: from_addr doesn't work
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hello! I'm sending you what I've worked on so far. I have to leave home right now and haven't been able to finish everything, but you can start working on the updates for the presale box. I'll review everything tonight and update it further—only a few small things are missing.
+
+🛠 Changes for the Presale Box:
+<!-- 🔹 Replace all instances of "LING" with "MKYL" since the token name is not LING. -->
+
+<!-- 🔹 Add the investment progress bar showing the total amount raised (I'll send you a screenshot). -->
+
+<!-- 🔹 Add a purchase history section below the presale box (I'll send a screenshot). -->
+
+<!-- 🔹 Display a red warning message when a purchase below $50 is entered (e.g., "Minimum purchase: $50"). -->
+
+<!-- 🔹 Include a referral link below the presale box (Text: "Get Referral Link"). -->
+
+<!-- 🔹 Show the Listing TGE Price as $0.006 and the current % savings (I'll send a screenshot). -->
+
+<!-- 🔹 Below the "Claimable" section, add a box showing the % bonus for large purchases (I'll send a screenshot). -->
+
+<!-- 🔹 Fix the "MAX" button—it doesn’t detect the available balance when clicked. -->
+
+<!-- 🔹 Change "Purchasez" to "My Balance" to be more clear. -->
+
+🔹 Fix the "Claimable" percentage:
+
+It currently shows 100% right after buying, but it should display 0% at first.
+The correct vesting percentage should be shown only after the presale ends.
+🔍 Questions & Additional Features:
+🔹 Explain the "MANAGE" section and how it assigns allocations only to my account.
+
+🔹 Change "Manage" to "Presale" for clarity.
+
+🔹 To simplify things, we will create a separate webpage for the roadmap, tokenomics, whitepaper, etc.
+
+We need a code snippet to embed a simplified presale box that redirects to the full presale page when clicked. (I'll send a screenshot of the new box).
+🔹 Add a navigation menu in the top right corner with:
+
+Buy MKYL (link to Solanex)
+Tokenomics (link to Solanex)
+Whitepaper
+Main Website
+🔹 At the bottom, add a footer with:
+
+Social media icons (I'll send the links).
+Links to Terms & Conditions and Privacy Policy.
+Also, include the project logo.
+
+
+1️⃣ Changes in the Presale Box
+✅ Buttons and Texts:
+
+<!-- Change "Select Wallet" to "Connect Wallet" in the top right corner. -->
+
+<!-- Make the "Connect Wallet" button more noticeable (color change or white border). -->
+
+<!-- When purchasing and clicking "Go Next", change "Mark Transaction as Sent" to "Confirm Transaction". -->
+
+<!-- Change "Purchased" to "My Balance". -->
+
+✅ Corrections in Displayed Data:
+
+<!-- When purchasing, the total token amount should not appear in "Claimable". It should remain 0 until the end of the presale, when the correct percentage is unlocked. -->
+
+<!-- Add a new box below "Claimable" labeled "Claimed", displaying the total tokens already withdrawn. -->
+
+<!-- Add "Min $50" to the right of "Choose your payment method & amount (Min $50)". -->
+
+<!-- Bold the TGE price next to "16.67% to TGE Price $0.006". -->
+
+<!-- Add this text at the bottom of the presale box:
+"Earn an extra 10% from referrals." (Must link to the affiliate section). -->
+
+✅ Design & Functionality Adjustments:
+
+<!-- Affiliate box on mobile: Adjust size; currently, it gets cut off and misaligns the page. -->
+
+<!-- Logo on mobile: Move the affiliate button inside the new menu (details below) to free up space. Keep only "Presale" and "Connect Wallet" visible. -->
+
+<!-- Clicking "Presale" currently leads to "Manage"—fix the link and move "Manage" to the new menu. -->
+
+
+
+25/07/01
+
+- Resolve the contract issue, which we're already working on.
+
+<!-- - Upload the website to our domain, which is already there. -->
+
+- Implement links and some text in menus (I'll send them to you)
+
+<!-- - Set the admin section so it's only visible to us with a username and password or similar. (I assume you remember the section where we edit the round numbers and so on) -->
+
+- Set all wallets to real.
+
+<!-- - Change the logo to a new one. (I'll send it to you) -->
+
+- Set a large, highly visible counter: PRESALE STARTS IN 30 Days - 24 Hours - 60 Minutes - 60 Seconds. (Can be modified)
+
+- Once finished, you'll tell us how to check purchases to make sure everything is working.
+
+I suppose I'll leave something out; the point is to leave it as we left it so we can invest in it. We don't want more things, but to leave what's good. 👌

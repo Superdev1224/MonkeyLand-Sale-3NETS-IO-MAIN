@@ -1,0 +1,72 @@
+    function claimableAmount(
+        address _user,
+        uint256 _stageId
+    ) public view returns (uint256) {
+        UserInfo storage user = userInfo[_user][_stageId];
+        if (claimStartTime == 0 || user.tokenAmount == 0) return 0;
+
+        uint256 initialUnlock = (user.tokenAmount *
+            initialUnlockPercentage[_stageId]) / 100;
+        uint256 stageVestingPeriod = vestingPeriods[_stageId];
+
+        // Already claimed everything
+        if (user.tokenAmount <= user.tokenClaimed) return 0;
+
+        // Before cliff period ends
+        uint256 cliffTime = claimStartTime +
+            (cliffPeriods[_stageId] * TimeUnit);
+        if (block.timestamp < cliffTime) {
+            return user.vestingLastTime == 0 ? initialUnlock : 0;
+        }
+
+        uint256 elapsedVestingCycles = (block.timestamp - claimStartTime) /
+            TimeUnit;
+
+        // Enforce one claim per day
+        if (elapsedVestingCycles + 1 < user.vestingLastTime) return 0;
+
+        uint256 vestedAmount;
+        if (elapsedVestingCycles + 1 >= stageVestingPeriod) {
+            vestedAmount = user.tokenAmount; // All tokens vested
+        } else {
+            uint256 linearVested = ((user.tokenAmount - initialUnlock) *
+                (elapsedVestingCycles + 1)) / stageVestingPeriod;
+            vestedAmount = initialUnlock + linearVested;
+        }
+
+        if (vestedAmount <= user.tokenClaimed) return 0;
+
+        return vestedAmount - user.tokenClaimed;
+    }
+
+//** Claimable Amount in given stage */
+elapsedVestingCycles = [0, 1, 2, 3, 4, ..., 10, 11]
+
+// Vesting Last Index
+vestingLastTime = [1, 2, 3, ... , 11, 12]
+During cliff period(inital lock period), vestingLastTime = 0;
+
+So compared like following
+
+// Enforce one claim per day
+if (elapsedVestingCycles + 1 < user.vestingLastTime) return 0;
+
+// Optimized this
+        uint256 elapsedVestingCycles = (block.timestamp - claimStartTime) /
+            TimeUnit + 1; 
+
+        // Enforce one claim per day
+        if (elapsedVestingCycles < user.vestingLastTime) return 0;
+
+        uint256 vestedAmount;
+        if (elapsedVestingCycles >= stageVestingPeriod) {
+            vestedAmount = user.tokenAmount; // All tokens vested
+        } else {
+            uint256 linearVested = ((user.tokenAmount - initialUnlock) *
+                elapsedVestingCycles) / stageVestingPeriod;
+            vestedAmount = initialUnlock + linearVested;
+        }
+
+        if (vestedAmount <= user.tokenClaimed) return 0;
+
+        return vestedAmount - user.tokenClaimed;

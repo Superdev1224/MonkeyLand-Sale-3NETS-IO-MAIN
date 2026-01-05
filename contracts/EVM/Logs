@@ -1,0 +1,59 @@
+20
+25
+30
+35
+40
+45
+50
+55
+
+
+Referrer Master Wallets
+EVM:                Safu Hub Fee                0x35728f672D55Fd63261Ba230Add6ed31421e1708
+Solana:             Acc2                        Enqji9EvifDfyXVBWyWMQG6DXD99TxTJG8sVDEPm7YRN
+
+http://localhost:3001/?ref=6X01BI6POY
+
+Test User Wallets
+EVM:                Safu Hub DP             0xb888c25fd59C1F410d8512a9466A5A0d9e1649A6
+Solana:             Acc6_Test               8AyBCK1Be5StqxokrDG9pqzECb4EJwkR39bJy7RrVHWt
+
+Deploy:: set up 
+
+export const isBackendLive = true;
+
+export const CLAIM_SERBER_BASE_URL = isBackendLive ? "https://monky-claim-server.onrender.com" : "http://localhost:3000"
+
+================================================== 
+On EVM::
+- Update contract address on frontend, and onrender env file
+
+- setting: Update Operator and TimeUnit
+
+
+
+On Solana::
+
+New Program ID --> Build --> Deploy
+
+- Update program ID on frontend, and onrender env file
+
+- Init Vesting Config
+
+- Create Presale
+
+- Init Preale to initialize presale_info Usdc, and Usdt Token Account
+
+- Deposit Token: 2 times of total sold
+
+- Add Evm tokens
+
+- Unsold Token Burn
+
+- Relayer Transfer Checking
+
+- User Claim Tokens
+
+- Category Withdraw Tokens
+
+- Owner Withdraw Funds (SOL, USDC, USDT)

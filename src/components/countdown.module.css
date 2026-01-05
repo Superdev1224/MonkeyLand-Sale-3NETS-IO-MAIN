@@ -1,0 +1,29 @@
+.countdown {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cd-box {
+  flex: 1 1 70px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(15, 163, 255, 0.3);
+  border-radius: 10px;
+  padding: 10px 14px;
+  text-align: center;
+  min-width: 70px;
+}
+
+.cd-box .num {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--cyan);
+  display: block;
+}
+
+.cd-box .lab {
+  font-size: 11px;
+  opacity: 0.7;
+  display: block;
+}

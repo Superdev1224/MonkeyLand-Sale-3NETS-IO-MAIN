@@ -1,0 +1,67 @@
+Tester - Acc3:                      6KS51nUzH1wKjADvdJgNX2X3PPiBAsynCQyWFeZjmGGa
+
+Referer - Acc2 Fee:                 FrS5tsDUKupVLVHmm7d7jMAYZ3jNCnvwn6YiWEfAN4E8
+Rerral Link:                        http://localhost:3000/?ref=SeF5gfQHXhcIYIUzz7q7wZNLM3wAPaija6LvJRsNA4R8
+
+# First Claimed
+
+[
+  {
+    "publicKey": "E9R5EaEM6EL9CQzTbZ2iZvz8797E3qb8iXWXkVowWv5U",
+    "account": {
+      "referrer": "11111111111111111111111111111111",
+      "referralsCount": "0",
+      "buyQuoteAmount": "1654000000000",
+      "buyTokenAmount": "427671111111",
+      "buyTime": "1741625492",
+      "claimQuoteAmount": "0",
+      "claimTokenAmount": "0",
+      "claimTime": "0",
+      "presaleId": 0,
+      "roundAmounts": [
+        "10000000000",
+        "24000000000",
+        "50000000000",
+        "0",
+        "210000000000",
+        "51271111111",
+        "82400000000",
+        "0"
+      ],
+      "roundClaimed": [
+        "1291666666",
+        "3540000000",
+        "9500000000",
+        "0",
+        "53812500000",
+        "19739377777",
+        "38453333333",
+        "0"
+      ],
+      "vestingLastTime": [
+        "1741627746",
+        "1741627746",
+        "1741627746",
+        "0",
+        "1741627746",
+        "1741627746",
+        "1741627746",
+        "0"
+      ],
+      "vestingNextIndex": [
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "2",
+        "2",
+        "0"
+      ]
+    }
+  }
+]
+
+1741625640
+tge:  1741625640
+next: 1741626840

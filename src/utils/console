@@ -1,0 +1,20 @@
+const LOG_ENABLED = true; // or use a config
+
+export const logger = {
+  log: (...args) => {
+    if (LOG_ENABLED) console.log("[LOG]", ...args);
+  },
+  warn: (...args) => {
+    if (LOG_ENABLED) console.warn("[WARN]", ...args);
+  },
+  error: (...args) => {
+    if (LOG_ENABLED) console.error("[ERROR]", ...args);
+    else console.error("[ERROR]", ...args); // Always show errors in production
+  },
+  debug: (...args) => {
+    if (LOG_ENABLED) console.debug("[DEBUG]", ...args);
+  },
+  info: (...args) => {
+    if (LOG_ENABLED) console.info("[INFO]", ...args);
+  },
+};
